@@ -110,11 +110,7 @@ Key modules:
 
 ---
 
-## 📈 Resume Value
 
-Designed and implemented a scalable, event-driven Data Engineering pipeline using AWS services and Terraform, with streaming-ready architecture using Kinesis Data Streams.
-
----
 
 ## 🔮 Future Enhancements
 
@@ -123,3 +119,4 @@ Designed and implemented a scalable, event-driven Data Engineering pipeline usin
 - CI/CD pipeline for Terraform
 - Data Quality validation layer
 - Enhanced shard scaling strategy
+
